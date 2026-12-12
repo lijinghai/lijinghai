@@ -48,6 +48,10 @@
   <img src="https://img.shields.io/badge/Direction-VLN%20%2F%20Embodied%20AI-7C3AED?style=flat-square" alt="VLN and Embodied AI" />
 </p>
 
+<h3 align="center">
+  <a href="https://lijinghai.github.io/">个人主页 · lijinghai.github.io</a>
+</h3>
+
 ## Robotics & Embodied AI
 
 **机器人自主导航 · 具身智能 · 机器人系统研发**
