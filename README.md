@@ -49,8 +49,10 @@
 </p>
 
 <h3 align="center">
-  <a href="https://lijinghai.github.io/">个人主页 · lijinghai.github.io</a>
+  <a href="https://lijinghai.github.io/">欢迎访问我的个人主页 →</a>
 </h3>
+
+<p align="center">看实车演示，读长程 VLN 研究记录</p>
 
 ## Robotics & Embodied AI
 
