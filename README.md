@@ -48,99 +48,101 @@
   <img src="https://img.shields.io/badge/Direction-VLN%20%2F%20Embodied%20AI-7C3AED?style=flat-square" alt="VLN and Embodied AI" />
 </p>
 
-## Robotics & Embodied AI
+## 长程视觉语言导航 · VLN
 
 **控制工程硕士研究生 · RabbitRobot 开发者**
 
-我研究长程视觉语言导航，关注机器人如何形成空间记忆、诊断偏航并恢复任务。<br>我在 RabbitRobot 开源平台上搭建底盘、接入多种传感器，做 ROS 2 定位建图与规划控制，也把多模态模型部署到机器人上。
+我研究地面机器人如何按语言指令完成多步导航，重点是**空间语义记忆、偏航诊断与任务恢复**。<br>在 RabbitRobot 开源平台上，我自建底盘，做 ROS 2 定位建图、规划控制和多模态模型部署。
 
-[个人网站](https://lijinghai.github.io/) · [项目全集](https://lijinghai.github.io/RabbitRobot/) · [研究](https://lijinghai.github.io/RabbitRobotNav/) · [看演示](https://lijinghai.github.io/RabbitRobot/projects/rabbitnav-lightnav0.html#demo) · [邮件](mailto:lijinghailjh@163.com)
-
-## Selected Projects · 精选项目
+**[VLN 研究](https://lijinghai.github.io/RabbitRobotNav/)**　[仿真演示](https://lijinghai.github.io/RabbitRobot/projects/rabbitnav-lightnav0.html#demo)　[项目集](https://lijinghai.github.io/RabbitRobot/)　[网站](https://lijinghai.github.io/)　[邮件](mailto:lijinghailjh@163.com)
 
 <table>
 <tr><td>
 
-[<img src="https://lijinghai.github.io/RabbitRobotNav/assets/2026-12-01/proposal-demo.jpg" align="left" width="260" alt="Rabbit-RobotNav 长程导航研究演示封面">](https://lijinghai.github.io/RabbitRobotNav/) **[Rabbit-RobotNav](https://lijinghai.github.io/RabbitRobotNav/)** · 硕士论文研究中
+[<img src="https://lijinghai.github.io/RabbitRobotNav/assets/2026-12-01/proposal-demo.jpg" align="left" width="260" alt="Rabbit-RobotNav 长程视觉语言导航研究演示">](https://lijinghai.github.io/RabbitRobotNav/#showcase) **[Rabbit-RobotNav](https://lijinghai.github.io/RabbitRobotNav/)** · 硕士论文在研
 
-走错路后，机器人该回到哪里？我研究如何筛选可信的历史观测，用时序证据诊断偏航、选择恢复锚点，再核对地标与任务进度。
+**把第一个路口当成第二个，机器人如何纠错？** 我研究如何筛选可信的历史观测，结合地标和指令进度诊断偏航，选择恢复锚点，再用新观测确认能否继续任务。
 
-`VLN` `语义记忆` `Recovery Anchors`
+`VLN` `语义记忆` `恢复锚点`　[研究方法](https://lijinghai.github.io/RabbitRobotNav/#method)
 
 </td></tr>
 <tr><td>
 
 [<img src="https://lijinghai.github.io/RabbitRobot/images/lightnav0/habitat-preview.gif" align="left" width="260" alt="自建 AMR V5.1 在 Habitat 室内场景中的行驶回放">](https://lijinghai.github.io/RabbitRobot/projects/rabbitnav-lightnav0.html#demo) **[RabbitNav × LightNav-0](https://lijinghai.github.io/RabbitRobot/projects/rabbitnav-lightnav0.html)** · 单路线运动学仿真
 
-在 Habitat 中复刻自建 AMR V5.1，接入 LightNav-0。模型根据相机图像预测航点，控制器据此驱动车模。本次累计行驶 **31.62 米**，停车时距预设停点约 **22 厘米**。
+我在 Habitat 中复刻自建 AMR V5.1。LightNav-0 根据画面和局部提示预测航点，我将航点接入控制器。车模累计行驶 **31.62 米**，停车时距预设停点约 **22 厘米**。
 
-`Real2Sim` `Habitat` `视觉航点预测`
+`Real2Sim` `Habitat` `航点预测`　[导航回放](https://lijinghai.github.io/RabbitRobot/projects/rabbitnav-lightnav0.html#demo)
 
 </td></tr>
 <tr><td>
 
+[<img src="https://lijinghai.github.io/RabbitRobot/images/rabbitrobot/robotdog_vln_turn.jpg" align="left" width="260" alt="Go2X 四足机器人平台实拍，模型测试仅做影子推理">](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-robotdog-vln.html) **[MiniCPM-RobotTrack](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-robotdog-vln.html#architecture)** · 多平台适配
+
+我在 [R1 Pro](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-r1-pro-vln.html#evidence) 本机回放 32 帧实采图像，核对历史窗口与轨迹输出。在 [Go2X](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-robotdog-vln.html) 上跨机接入 RGB-D 和里程计，用 **31 帧历史观测**预测 **8 点轨迹**，未下发运动指令。
+
+`RGB-D` `ROS 2` `Shadow`　[实测记录](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-robotdog-vln.html#model-stack)
+
+</td></tr>
+</table>
+
+## 机器人系统 · Robotics
+
+<table>
+<tr><td>
+
 [<img src="https://lijinghai.github.io/RabbitRobot/images/rabbitrobot/amr2_field_test_18s.jpg" align="left" width="260" alt="自建 AMR2 在实验室转向测试">](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-amr2.html) **[RabbitRobot AMR2](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-amr2.html)** · 实车联调
 
-自建移动底盘，完成机械装配、电气布线，接入 CAN 驱动与激光雷达，按 CAD 尺寸核对 TF 和规划轮廓。实车已测试转向，Nav2 仅做指令空跑，自主导航待验证。
+我装配底盘、铺设线束，接入 CAN 驱动和激光雷达，按 CAD 尺寸核对坐标变换与底盘轮廓。实车已完成转向测试，Nav2 仅做指令空跑，自主导航待验证。
 
-`CAN` `MID360` `ROS 2` `Nav2` `footprint`
+`CAN` `MID360` `TF` `Nav2`　[整车联调](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-amr2.html)
 
 </td></tr>
 <tr><td>
 
 [<img src="https://lijinghai.github.io/projects/sweeper/assets/build-front-view.jpg" align="left" width="260" alt="自主清扫机器人原型的双边刷、底盘和电控实物">](https://lijinghai.github.io/projects/sweeper/#validation) **[Sweeper 自主清扫机器人](https://lijinghai.github.io/projects/sweeper/)** · 场地实测
 
-独立改造电路和线束，接入底盘与传感器，排查雷达与 TF 时序问题，实现覆盖路径分段执行。指定场地的 [46 次历史测试](https://lijinghai.github.io/projects/sweeper/#validation)中，**39 次通过、7 次失败**，最长连续通过 22 次。
+独立改造电路和线束，接入底盘与传感器，排查雷达与 TF 时序问题，实现覆盖路径分段执行。指定场地的 46 次历史测试中，**39 次通过、7 次失败**，最长连续通过 22 次。
 
-`ROS 2` `Nav2` `覆盖规划` `Web 控制台`
-
-</td></tr>
-<tr><td>
-
-[<img src="https://lijinghai.github.io/RabbitRobot/images/rabbitrobot/omnihand_2025_cover.jpg" align="left" width="260" alt="OmniHand 双手实机通信与关节控制台架">](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-omnihand-2025.html) **[具身智能多平台实践](https://lijinghai.github.io/RabbitRobot/)** · 闭环待验证
-
-适配 MiniCPM-RobotTrack，在 [R1 Pro](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-r1-pro-vln.html) 本机做回放推理，在 [Go2X](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-robotdog-vln.html) 跨机接入 RGB-D 和里程计，只推理、不下发动作。已联调 [EDULITE A3 机械臂](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-edulite-a3-vla.html) 与 [OmniHand 灵巧手](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-omnihand-2025.html)，用 [DAS Ego × UMI](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-ego-umi.html) 采集双手操作素材。
-
-`Shadow` `ROS 2 Control` `MoveIt 2` `LeRobot / VLA 接入中`
+`ROS 2` `Nav2` `覆盖规划`　[测试记录](https://lijinghai.github.io/projects/sweeper/#validation)
 
 </td></tr>
 <tr><td>
 
-[<img src="https://lijinghai.github.io/RabbitRobot/images/rabbitrobot/ros2_web_multi_nav.png" align="left" width="260" alt="ROS 2 Web 控制台的多点导航地图、路径和状态面板">](https://github.com/lijinghai/ljh_robot_ros2_web) **[RabbitRobot ROS 2 Web Console](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-ros2-web.html)** · [开源](https://github.com/lijinghai/ljh_robot_ros2_web)
+[<img src="https://lijinghai.github.io/RabbitRobot/images/rabbitrobot/ros2_web_multi_nav.png" align="left" width="260" alt="ROS 2 Web 控制台的多点导航地图、路径和状态面板">](https://github.com/lijinghai/ljh_robot_ros2_web) **[ROS 2 Web Console](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-ros2-web.html)** · 开源控制台
 
-开发浏览器端控制台，通过 rosbridge 订阅实时数据，在地图上叠加点云、TF、车体模型和导航路径。支持单点与多点目标下发、重定位和任务状态监控。
+开发浏览器端控制台，通过 rosbridge 的 WebSocket 接口订阅实时数据，在地图上叠加点云、TF、车体模型和导航路径。支持单点与多点目标下发、重定位和任务状态监控。
 
-`React` `TypeScript` `Three.js` `rosbridge` `WebSocket`
+`React` `TypeScript` `Three.js`　[查看源码](https://github.com/lijinghai/ljh_robot_ros2_web)
 
 </td></tr>
 </table>
 
-## Core Competencies · 核心技术
+**操作与数据采集**　已联调 [EDULITE A3 机械臂](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-edulite-a3-vla.html) 和 [OmniHand 灵巧手](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-omnihand-2025.html)，用 [DAS Ego × UMI](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-ego-umi.html) 采集双手操作素材。LeRobot / VLA 正在接入，闭环控制待验证。
+
+## 核心技术 · Skills
 
 <table>
 <thead><tr><th width="96">技术方向</th><th>工程实践与研究</th></tr></thead>
 <tbody>
-<tr><td>具身智能</td><td>MiniCPM-RobotTrack、LightNav-0 模型部署与适配，VLM / VLN 研究，LeRobot / VLA 接入中</td></tr>
+<tr><td>VLN 研究</td><td>Long-Horizon Vision-Language Navigation · 语义建图、时序证据、偏航诊断与恢复评估</td></tr>
+<tr><td>模型适配</td><td>LightNav-0 航点预测、MiniCPM-RobotTrack 时序推理、RGB-D 与里程计跨机传输</td></tr>
 <tr><td>感知建图</td><td>LiDAR、RGB-D、IMU 融合，FAST-LIO2、RTAB-Map、Cartographer、EKF</td></tr>
 <tr><td>规划控制</td><td>Nav2、MPPI、覆盖路径规划、航点跟踪</td></tr>
-<tr><td>系统集成</td><td>ROS 2、TF2、CAN、URDF、Gazebo、Habitat</td></tr>
+<tr><td>系统集成</td><td>ROS 2、TF2、CAN、URDF、ROS 2 Control、MoveIt 2、Gazebo、Habitat</td></tr>
 <tr><td>开发语言</td><td>Python、C++、TypeScript、Java</td></tr>
 <tr><td>部署工具</td><td>Linux、Jetson、Git、React、Three.js</td></tr>
 </tbody>
 </table>
 
-## Research Focus · 当前研究
-
-**回到同一路口，就能继续原来的任务吗？**<br>我在[长程视觉语言导航研究](https://lijinghai.github.io/RabbitRobotNav/)中探索如何用历史观测构建语义地图，结合空间推理与任务进度判断恢复是否有效。我正在设计仿真评估方案与实机接口，以便对比仿真和实机中的导航行为。
-
-## Open Source · 精选开源
+## 开源与实践 · Open Source
 
 - **机器人系统**　[ROS 2 Web 控制台](https://github.com/lijinghai/ljh_robot_ros2_web) · [D435 与 L1 雷达融合建图](https://github.com/lijinghai/RabbitRobot-D435-L1lidar-RTABMap-ROS2) · [Jetson 上的 MPU6050 接入](https://github.com/lijinghai/RabbitRobot-JetsonOrinSuper_MPU6050-ROS2)
 - **相机与工具**　[Gemini 335 官方驱动适配](https://github.com/lijinghai/ljh_Gemini335) · [Research Desk 文献工作台](https://github.com/lijinghai/ljh-research-desk) · [个人网站源码](https://github.com/lijinghai/lijinghai.github.io)
 - **工程记录**　[HandLiDAR 手持建图](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-handlidar.html) · [CoveragePath 覆盖规划](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-coverage.html)
 - **早期开发**　WarmSearch 失物招领 · [Spring Boot 服务](https://github.com/lijinghai/WarmSearch) · [Vue 管理端](https://github.com/lijinghai/WarmSearch-Web) · [UniApp 客户端](https://github.com/lijinghai/WarmSearch-uniapp)
 
-## GitHub Activity
+## 近期动态 · GitHub Activity
 
 [最近更新的仓库](https://github.com/lijinghai?tab=repositories&sort=updated) · [项目与实验记录更新](https://github.com/lijinghai/lijinghai.github.io/commits/main/)
 
