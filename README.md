@@ -58,7 +58,7 @@
 
 **机器人自主导航 · 具身智能 · 机器人系统研发**
 
-我是控制工程硕士研究生，也是 [RabbitRobot](https://lijinghai.github.io/RabbitRobot/) 开发者。我自建移动底盘，集成传感器和 ROS 2 导航系统，研究<strong>长程视觉语言导航（VLN）</strong>中的偏航诊断与任务恢复。
+我是控制工程硕士研究生，也是 [RabbitRobot](https://lijinghai.github.io/RabbitRobot/) 创造者。我自建移动底盘，集成传感器和 ROS 2 导航系统，研究<strong>长程视觉语言导航（VLN）</strong>中的偏航诊断与任务恢复。
 
 **Career Interests**　具身导航 · 自动驾驶规划控制<br>**核心能力** [具身智能算法研究](https://lijinghai.github.io/RabbitRobotNav/#method) · [自主导航与规划控制](https://lijinghai.github.io/projects/sweeper/#workflow)　[机器人系统研发](https://lijinghai.github.io/RabbitRobot/#amr2) · [多模态模型部署与跨平台适配](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-robotdog-vln.html#architecture)
 
