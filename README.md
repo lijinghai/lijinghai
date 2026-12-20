@@ -52,26 +52,26 @@
   <a href="https://lijinghai.github.io/">欢迎访问我的个人主页 →</a>
 </h3>
 
-<p align="center">看实车演示，读长程 VLN 研究记录</p>
+<p align="center">看实车演示，了解长程 VLN 项目</p>
 
 ## Robotics & Embodied AI
 
 **机器人自主导航 · 具身智能 · 机器人系统研发**
 
-我是控制工程硕士研究生，也是 [RabbitRobot](https://lijinghai.github.io/RabbitRobot/) 的提出者、创造者和开发者。我自建移动底盘，集成传感器和 ROS 2 导航系统，研究<strong>长程视觉语言导航（VLN）</strong>中的偏航诊断与任务恢复。
+我是控制工程硕士研究生，也是 [RabbitRobot](https://lijinghai.github.io/RabbitRobot/) 的提出者、创造者和开发者。我自建移动底盘，集成传感器和 ROS 2 导航系统，研究<strong>长程视觉语言导航（VLN）</strong>。
 
-**Career Interests**　具身导航 · 自动驾驶规划控制<br>**核心能力** [具身智能算法研究](https://lijinghai.github.io/RabbitRobotNav/#method) · [自主导航与规划控制](https://lijinghai.github.io/projects/sweeper/#workflow)　[机器人系统研发](https://lijinghai.github.io/RabbitRobot/#amr2) · [多模态模型部署与跨平台适配](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-robotdog-vln.html#architecture)
+**Career Interests**　具身导航 · 自动驾驶规划控制<br>**核心能力** [具身智能算法研究](#核心研究--长程-vln) · [自主导航与规划控制](https://lijinghai.github.io/projects/sweeper/#workflow)　[机器人系统研发](https://lijinghai.github.io/RabbitRobot/#amr2) · [多模态模型部署与跨平台适配](https://lijinghai.github.io/RabbitRobot/projects/rabbitrobot-robotdog-vln.html#architecture)
 
 ### 核心研究 · 长程 VLN
 
 <table>
 <tr><td height="159">
 
-[<img src="https://lijinghai.github.io/RabbitRobotNav/assets/2026-12-01/proposal-demo.jpg" align="left" width="260" alt="Rabbit-RobotNav 长程视觉语言导航研究演示">](https://lijinghai.github.io/RabbitRobotNav/#showcase) **[Rabbit-RobotNav](https://lijinghai.github.io/RabbitRobotNav/)** · 硕士论文在研
+[<img src="https://lijinghai.github.io/RabbitRobot/images/lightnav0/amr-real-to-sim.jpg" align="left" width="260" alt="RabbitNav 平台的 AMR V5.1 实车与 Habitat 仿真车模对照">](https://lijinghai.github.io/RabbitRobot/images/lightnav0/amr-real-to-sim.jpg) **Rabbit-RobotNav** · 长程视觉语言导航（VLN）
 
-**机器人提前停下，如何判断它走错了？** 我研究如何结合地标和指令进度诊断偏航，从历史观测中选取恢复锚点。一组 Gazebo 实验中，3 次提前停车均触发返回，但 3 次正常停车也都误报。地标核验与任务恢复待验证。
+**“穿过客厅，沿走廊前进，在第二个门口停下。”** 我在室内仿真环境中研究移动机器人如何结合沿途画面，理解并执行这样的多步导航指令。
 
-`语义记忆` `偏航诊断`　[研究方法](https://lijinghai.github.io/RabbitRobotNav/#method) · [实验记录](https://lijinghai.github.io/RabbitRobotNav/#results)
+`具身导航` `室内仿真`　[实车与仿真车模对照](https://lijinghai.github.io/RabbitRobot/images/lightnav0/amr-real-to-sim.jpg)
 
 </td></tr>
 </table>
