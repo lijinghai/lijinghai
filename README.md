@@ -71,7 +71,7 @@
 
 **“穿过客厅，沿走廊前进，在第二个门口停下。”** 我在室内仿真环境中研究移动机器人如何结合沿途画面，理解并执行这样的多步导航指令。
 
-`具身导航` `室内仿真`　[实车与仿真车模对照](https://lijinghai.github.io/RabbitRobot/images/lightnav0/amr-real-to-sim.jpg)
+`具身导航` `室内仿真`　[实车与仿真车模对照](https://lijinghai.github.io/RabbitRobot/images/lightnav0/amr-real-to-sim.jpg) · 相关论文待发表
 
 </td></tr>
 </table>
