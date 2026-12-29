@@ -36,8 +36,8 @@
 </p>
 
 <p align="center">
-  我从造车做起，把自研 AMR 复刻到 Habitat（<strong>Real2Sim</strong>），研究<strong>长程视觉语言导航（VLN）</strong>。<br>
-  在实车上，我用 ROS 2 和 Nav2 做建图、路径规划与导航调试。
+  我从搭建自研 AMR 做起，用 ROS 2 和 Nav2 做实车建图、路径规划与导航调试。<br>
+  我也在仿真中复现实车和室内场景（<strong>Real2Sim</strong>），研究<strong>长程视觉语言导航（VLN）</strong>，设计导航评测基准。
 </p>
 
 <p align="center">
@@ -87,6 +87,20 @@
 LightNav-0 根据车载画面和局部提示预测航点，我将航点接入仿真控制器。仿真车沿一条室内路线行驶 **31.62 米**，进入预设范围后停车。
 
 [导航回放](https://lijinghai.github.io/RabbitRobot/projects/rabbitnav-lightnav0.html#demo) · [实验条件](https://lijinghai.github.io/RabbitRobot/projects/rabbitnav-lightnav0.html#status)
+
+</td></tr>
+</table>
+
+<table>
+<tr><td width="1000" height="159">
+
+[<picture><source width="90%" media="(max-width: 359px)" srcset="./assets/images/projects/sim-desk-edge.png"><source width="92%" media="(max-width: 443px)" srcset="./assets/images/projects/sim-desk-edge.png"><source width="94%" media="(max-width: 554px)" srcset="./assets/images/projects/sim-desk-edge.png"><img src="./assets/images/projects/sim-desk-edge.png" align="left" width="260" alt="仿真雷达与深度相机检测桌沿"></picture>](./assets/images/projects/sim-desk-edge.png) **真实场景仿真与导航评测** · Real2Sim &amp; Benchmark（团队项目）
+
+我在 **Isaac Sim** 中为已有的室内 3DGS 场景添加碰撞体，接入仿真传感器和 **Nav2**，验证机器人绕桌导航。
+
+我还设计了覆盖指令导航、点目标导航、物体导航和行人跟随的评测基准，支持自动评分与多模型对比。
+
+[仿真雷达与深度相机检测桌沿](./assets/images/projects/sim-desk-edge.png)
 
 </td></tr>
 </table>
