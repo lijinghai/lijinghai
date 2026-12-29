@@ -94,13 +94,23 @@ LightNav-0 根据车载画面和局部提示预测航点，我将航点接入仿
 <table>
 <tr><td width="1000" height="159">
 
-[<picture><source width="90%" media="(max-width: 359px)" srcset="./assets/images/projects/sim-desk-edge.png"><source width="92%" media="(max-width: 443px)" srcset="./assets/images/projects/sim-desk-edge.png"><source width="94%" media="(max-width: 554px)" srcset="./assets/images/projects/sim-desk-edge.png"><img src="./assets/images/projects/sim-desk-edge.png" align="left" width="260" alt="仿真雷达与深度相机检测桌沿"></picture>](./assets/images/projects/sim-desk-edge.png) **从实景扫描到导航评测** · Real2Sim &amp; Benchmark
+[<picture><source width="90%" media="(max-width: 359px)" srcset="./assets/images/projects/sim-scene-collision.png"><source width="92%" media="(max-width: 443px)" srcset="./assets/images/projects/sim-scene-collision.png"><source width="94%" media="(max-width: 554px)" srcset="./assets/images/projects/sim-scene-collision.png"><source width="48%" media="(max-width: 1249px)" srcset="./assets/images/projects/sim-scene-collision.png"><img src="./assets/images/projects/sim-scene-collision.png" align="left" width="240" alt="室内 3DGS 场景与长桌周围的碰撞边界"></picture>](./assets/images/projects/sim-scene-collision.png)[<picture><source width="90%" media="(max-width: 359px)" srcset="./assets/images/projects/sim-rgb-depth.png"><source width="92%" media="(max-width: 443px)" srcset="./assets/images/projects/sim-rgb-depth.png"><source width="94%" media="(max-width: 554px)" srcset="./assets/images/projects/sim-rgb-depth.png"><source width="48%" media="(max-width: 1249px)" srcset="./assets/images/projects/sim-rgb-depth.png"><img src="./assets/images/projects/sim-rgb-depth.png" align="left" width="212" alt="仿真相机在同一时刻采集的 RGB 图和深度图"></picture>](./assets/images/projects/sim-rgb-depth.png) **Real2Sim** · 从扫描到仿真
 
-我用三维扫描仪采集室内环境，将重建的 3DGS 场景导入 **Isaac Sim**。配置碰撞体和仿真传感器后，我用 **Nav2** 验证了机器人能绕过长桌、驶入走廊。
+我用三维扫描仪采集室内环境，将重建的 3DGS 场景导入 **Isaac Sim**，为障碍物添加碰撞体，接入激光雷达和 RGB-D 相机。
 
-我还设计并实现了导航评测基准，覆盖指令导航、点目标导航、物体导航和行人跟随，支持自动评分与多模型对比。
+[场景与碰撞体](./assets/images/projects/sim-scene-collision.png) · [RGB-D 图像](./assets/images/projects/sim-rgb-depth.png)
 
-[仿真雷达与深度相机检测桌沿](./assets/images/projects/sim-desk-edge.png)
+</td></tr>
+</table>
+
+<table>
+<tr><td width="1000" height="159">
+
+[<picture><source width="90%" media="(max-width: 359px)" srcset="./assets/images/projects/sim-nav2-route.png"><source width="92%" media="(max-width: 443px)" srcset="./assets/images/projects/sim-nav2-route.png"><source width="94%" media="(max-width: 554px)" srcset="./assets/images/projects/sim-nav2-route.png"><source width="48%" media="(max-width: 1249px)" srcset="./assets/images/projects/sim-nav2-route.png"><img src="./assets/images/projects/sim-nav2-route.png" align="left" width="233" alt="Nav2 绕障仿真中的长桌与走廊到达画面"></picture>](./assets/images/projects/sim-nav2-route.png)[<picture><source width="90%" media="(max-width: 359px)" srcset="./assets/images/projects/sim-benchmark-tasks.png"><source width="92%" media="(max-width: 443px)" srcset="./assets/images/projects/sim-benchmark-tasks.png"><source width="94%" media="(max-width: 554px)" srcset="./assets/images/projects/sim-benchmark-tasks.png"><source width="48%" media="(max-width: 1249px)" srcset="./assets/images/projects/sim-benchmark-tasks.png"><img src="./assets/images/projects/sim-benchmark-tasks.png" align="left" width="219" alt="导航评测中的物体导航与行人跟随仿真画面"></picture>](./assets/images/projects/sim-benchmark-tasks.png) **导航验证与评测** · Benchmark
+
+我用 **Nav2** 完成绕障仿真。我设计并实现的评测基准覆盖指令导航、点目标导航、物体导航和行人跟随，支持自动评分与多模型对比。
+
+[绕桌到达走廊](./assets/images/projects/sim-nav2-route.png) · [评测任务](./assets/images/projects/sim-benchmark-tasks.png)
 
 </td></tr>
 </table>
