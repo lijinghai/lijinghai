@@ -94,11 +94,11 @@ LightNav-0 根据车载画面和局部提示预测航点，我将航点接入仿
 <table>
 <tr><td width="1000" height="159">
 
-[<picture><source width="90%" media="(max-width: 359px)" srcset="./assets/images/projects/sim-desk-edge.png"><source width="92%" media="(max-width: 443px)" srcset="./assets/images/projects/sim-desk-edge.png"><source width="94%" media="(max-width: 554px)" srcset="./assets/images/projects/sim-desk-edge.png"><img src="./assets/images/projects/sim-desk-edge.png" align="left" width="260" alt="仿真雷达与深度相机检测桌沿"></picture>](./assets/images/projects/sim-desk-edge.png) **真实场景仿真与导航评测** · Real2Sim &amp; Benchmark（团队项目）
+[<picture><source width="90%" media="(max-width: 359px)" srcset="./assets/images/projects/sim-desk-edge.png"><source width="92%" media="(max-width: 443px)" srcset="./assets/images/projects/sim-desk-edge.png"><source width="94%" media="(max-width: 554px)" srcset="./assets/images/projects/sim-desk-edge.png"><img src="./assets/images/projects/sim-desk-edge.png" align="left" width="260" alt="仿真雷达与深度相机检测桌沿"></picture>](./assets/images/projects/sim-desk-edge.png) **从实景扫描到导航评测** · Real2Sim &amp; Benchmark
 
-我在 **Isaac Sim** 中为已有的室内 3DGS 场景添加碰撞体，接入仿真传感器和 **Nav2**，验证机器人绕桌导航。
+我用三维扫描仪采集室内环境，将重建的 3DGS 场景导入 **Isaac Sim**。配置碰撞体和仿真传感器后，我用 **Nav2** 验证了机器人能绕过长桌、驶入走廊。
 
-我还设计了覆盖指令导航、点目标导航、物体导航和行人跟随的评测基准，支持自动评分与多模型对比。
+我还设计并实现了导航评测基准，覆盖指令导航、点目标导航、物体导航和行人跟随，支持自动评分与多模型对比。
 
 [仿真雷达与深度相机检测桌沿](./assets/images/projects/sim-desk-edge.png)
 
