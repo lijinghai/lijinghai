@@ -84,25 +84,51 @@
 <table>
 <tr><td width="1000" height="159">
 
-[<picture><source width="90%" media="(max-width: 359px)" srcset="./assets/images/projects/amr-real-to-sim.jpg"><source width="92%" media="(max-width: 443px)" srcset="./assets/images/projects/amr-real-to-sim.jpg"><source width="94%" media="(max-width: 554px)" srcset="./assets/images/projects/amr-real-to-sim.jpg"><img src="./assets/images/projects/amr-real-to-sim.jpg" align="left" width="260" alt="RabbitNav 平台的 AMR V5.1 实车与 Habitat 仿真车模对照"></picture>](https://lijinghai.github.io/RabbitRobot/images/lightnav0/amr-real-to-sim.jpg) **本体仿真** · 导航 Benchmark
+[<picture><source width="90%" media="(max-width: 359px)" srcset="./assets/images/projects/sim-scene-collision.png"><source width="92%" media="(max-width: 443px)" srcset="./assets/images/projects/sim-scene-collision.png"><source width="94%" media="(max-width: 554px)" srcset="./assets/images/projects/sim-scene-collision.png"><source width="48%" media="(max-width: 1249px)" srcset="./assets/images/projects/sim-scene-collision.png"><img src="./assets/images/projects/sim-scene-collision.png" align="left" width="240" alt="室内 3DGS 场景与长桌周围的碰撞边界"></picture>](./assets/images/projects/sim-scene-collision.png)[<picture><source width="90%" media="(max-width: 359px)" srcset="./assets/images/projects/sim-rgb-depth.png"><source width="92%" media="(max-width: 443px)" srcset="./assets/images/projects/sim-rgb-depth.png"><source width="94%" media="(max-width: 554px)" srcset="./assets/images/projects/sim-rgb-depth.png"><source width="48%" media="(max-width: 1249px)" srcset="./assets/images/projects/sim-rgb-depth.png"><img src="./assets/images/projects/sim-rgb-depth.png" align="left" width="212" alt="仿真相机在同一时刻采集的 RGB 图和深度图"></picture>](./assets/images/projects/sim-rgb-depth.png) **Real2Sim** · 从扫描到仿真
 
-我在 **Gazebo** 中复现自研 AMR V5.1，核对传感器布局和相同指令下的底盘控制输出。我还用三维扫描仪采集室内环境，将重建的 3DGS 场景导入 **Isaac Sim**，设计闭环评测基准，分别评估目标到达与主动停车。
+我用三维扫描仪采集室内环境，将重建的 3DGS 场景导入 **Isaac Sim**，为障碍物添加碰撞体，接入激光雷达和 RGB-D 相机。
 
-[AMR 实车与 Habitat 车模对照](https://lijinghai.github.io/RabbitRobot/images/lightnav0/amr-real-to-sim.jpg)
+[场景与碰撞体](./assets/images/projects/sim-scene-collision.png) · [RGB-D 图像](./assets/images/projects/sim-rgb-depth.png)
 
 </td></tr>
 </table>
+
+<table>
+<tr><td width="1000" height="159">
+
+[<picture><source width="90%" media="(max-width: 359px)" srcset="./assets/images/projects/sim-nav2-route.png"><source width="92%" media="(max-width: 443px)" srcset="./assets/images/projects/sim-nav2-route.png"><source width="94%" media="(max-width: 554px)" srcset="./assets/images/projects/sim-nav2-route.png"><source width="48%" media="(max-width: 1249px)" srcset="./assets/images/projects/sim-nav2-route.png"><img src="./assets/images/projects/sim-nav2-route.png" align="left" width="233" alt="Nav2 绕障仿真中的长桌与走廊到达画面"></picture>](./assets/images/projects/sim-nav2-route.png)[<picture><source width="90%" media="(max-width: 359px)" srcset="./assets/images/projects/sim-benchmark-tasks.png"><source width="92%" media="(max-width: 443px)" srcset="./assets/images/projects/sim-benchmark-tasks.png"><source width="94%" media="(max-width: 554px)" srcset="./assets/images/projects/sim-benchmark-tasks.png"><source width="48%" media="(max-width: 1249px)" srcset="./assets/images/projects/sim-benchmark-tasks.png"><img src="./assets/images/projects/sim-benchmark-tasks.png" align="left" width="219" alt="导航评测中的物体导航与行人跟随仿真画面"></picture>](./assets/images/projects/sim-benchmark-tasks.png) **导航 Benchmark** · 分别评估到达与主动停车
+
+我用 **Nav2** 验证绕障，设计了指令导航、点目标导航、物体导航和行人跟随四类闭环评测，支持自动评分与多模型对比。
+
+[绕桌到达走廊](./assets/images/projects/sim-nav2-route.png) · [评测任务](./assets/images/projects/sim-benchmark-tasks.png)
+
+</td></tr>
+</table>
+
+<table>
+<tr><td width="1000" height="159">
+
+[<picture><source width="90%" media="(max-width: 359px)" srcset="./assets/images/projects/amr-real-to-sim.jpg"><source width="92%" media="(max-width: 443px)" srcset="./assets/images/projects/amr-real-to-sim.jpg"><source width="94%" media="(max-width: 554px)" srcset="./assets/images/projects/amr-real-to-sim.jpg"><img src="./assets/images/projects/amr-real-to-sim.jpg" align="left" width="260" alt="RabbitNav 平台的 AMR V5.1 实车与 Habitat 仿真车模对照"></picture>](./assets/images/projects/amr-real-to-sim.jpg) **自研 AMR V5.1** · 从实车到 Habitat
+
+我在 **Habitat** 中按实车布局复现底盘、驱动轮、相机立柱和前后雷达，并将 LightNav-0 预测的航点接入仿真控制器，让车模沿室内路线行驶并按预设条件停车。
+
+[实车与车模对照](./assets/images/projects/amr-real-to-sim.jpg) · [Habitat 导航回放](https://lijinghai.github.io/RabbitRobot/projects/rabbitnav-lightnav0.html#demo)
+
+</td></tr>
+</table>
+
+**Gazebo 仿真验证** · 我核对了传感器的安装位置，并对比了相同指令下实车与仿真控制器的输出。[查看 Gazebo 回放](https://lijinghai.github.io/RabbitRobotNav/#case-video)
 
 ### 具身智能数据构建
 
 <table>
 <tr><td width="1000" height="159">
 
-[<picture><source width="90%" media="(max-width: 359px)" srcset="./assets/images/projects/mp3d-instruction-replay.png"><source width="92%" media="(max-width: 443px)" srcset="./assets/images/projects/mp3d-instruction-replay.png"><source width="94%" media="(max-width: 554px)" srcset="./assets/images/projects/mp3d-instruction-replay.png"><img src="./assets/images/projects/mp3d-instruction-replay.png" align="left" width="260" alt="Rabbit-RobotNav 在 MP3D 中回放指令顺序扰动，标出触发重规划的位置"></picture>](https://lijinghai.github.io/RabbitRobotNav/#case-video) **导航纠错数据** · 轨迹生成与动作标注
+[<picture><source width="90%" media="(max-width: 359px)" srcset="./assets/images/projects/mp3d-instruction-replay.png"><source width="92%" media="(max-width: 443px)" srcset="./assets/images/projects/mp3d-instruction-replay.png"><source width="94%" media="(max-width: 554px)" srcset="./assets/images/projects/mp3d-instruction-replay.png"><img src="./assets/images/projects/mp3d-instruction-replay.png" align="left" width="260" alt="Rabbit-RobotNav 在 MP3D 中回放指令顺序扰动，标出触发重规划的位置"></picture>](https://lijinghai.github.io/RabbitRobotNav/assets/g1-global-trajectory-h264.mp4) **导航纠错数据** · 轨迹生成与动作标注
 
 我在仿真中让机器人错过转弯，生成纠正轨迹，标注速度、时长和停车动作。随后只用动作标签回放，筛出能复现纠正过程的样本。
 
-[图示 · MP3D 指令扰动回放](https://lijinghai.github.io/RabbitRobotNav/#case-video)
+[图示 · MP3D 指令扰动回放](https://lijinghai.github.io/RabbitRobotNav/assets/g1-global-trajectory-h264.mp4)
 
 </td></tr>
 </table>
