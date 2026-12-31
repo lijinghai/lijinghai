@@ -79,6 +79,18 @@
 </td></tr>
 </table>
 
+<table>
+<tr><td width="1000" height="159">
+
+[<picture><source width="90%" media="(max-width: 359px) and (prefers-reduced-motion: no-preference)" srcset="./assets/images/projects/vln-history-map.gif"><source width="90%" media="(max-width: 359px)" srcset="./assets/images/projects/vln-history-map.jpg"><source width="92%" media="(max-width: 443px) and (prefers-reduced-motion: no-preference)" srcset="./assets/images/projects/vln-history-map.gif"><source width="92%" media="(max-width: 443px)" srcset="./assets/images/projects/vln-history-map.jpg"><source width="94%" media="(max-width: 554px) and (prefers-reduced-motion: no-preference)" srcset="./assets/images/projects/vln-history-map.gif"><source width="94%" media="(max-width: 554px)" srcset="./assets/images/projects/vln-history-map.jpg"><source media="(prefers-reduced-motion: no-preference)" srcset="./assets/images/projects/vln-history-map.gif"><img src="./assets/images/projects/vln-history-map.jpg" align="left" width="260" alt="MP3D 仿真回放，点云随机器人行进逐帧累积，走廊标记从绿色变为橙色"></picture>](./assets/images/projects/vln-history-map.gif) **自建 VLN 历史语义地图** · 边走边建，记住来路
+
+我用沿途的 RGB-D 图像和位姿从零建图，记录机器人何时、在哪里看到了什么。后续画面更像客厅时，系统会降低「走廊」的可信度，同时保留原来的判断供回查。
+
+[MP3D 仿真回放](./assets/images/projects/vln-history-map.gif) · [查看新旧观测冲突](./assets/images/projects/vln-history-map.jpg)
+
+</td></tr>
+</table>
+
 ### Real2Sim 与具身导航评测
 
 <table>
