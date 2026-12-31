@@ -86,7 +86,7 @@
 
 我用沿途的 RGB-D 图像和位姿从零建图，记录机器人何时、在哪里看到了什么。后续画面更像客厅时，系统会降低「走廊」的可信度，同时保留原来的判断供回查。
 
-[MP3D 仿真回放](./assets/images/projects/vln-history-map.gif) · [查看新旧观测冲突](./assets/images/projects/vln-history-map.png)
+[B 站完整视频](https://www.bilibili.com/video/BV1Rr2xzAEV9/) · [MP3D 仿真回放](./assets/images/projects/vln-history-map.gif) · [查看新旧观测冲突](./assets/images/projects/vln-history-map.png)
 
 </td></tr>
 </table>
